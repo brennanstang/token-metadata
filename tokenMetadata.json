@@ -1,0 +1,21 @@
+{
+    "name": "eSportsElo",
+    "symbol": "eSPe",
+    "description": "Supporting eSports globally as well as to be used as currency on eSportsElo.com and upcoming stats/sportsbook for eSports.",
+    "image": "https://imgur.com/a/espe-logo-jtPGMQh",
+    "external_url": "https://esportselo.com",
+    "attributes": [
+        {
+            "trait_type": "Category",
+            "value": "Meme Coin"
+        }
+    ],
+    "properties": {
+        "files": [
+            {
+                "uri": "https://imgur.com/a/espe-logo-jtPGMQh",
+                "type": "image/png"
+            }
+        ]
+    }
+}
